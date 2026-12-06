@@ -1,0 +1,10 @@
+fastapi==0.139.2
+uvicorn[standard]==0.34.0
+httpx==0.28.1
+python-multipart==0.0.32
+python-dotenv==1.2.1
+tencentcloud-sdk-python==3.0.1424
+pywebpush==2.0.3
+pillow==12.3.0
+pypinyin==0.55.0
+redis==5.2.1

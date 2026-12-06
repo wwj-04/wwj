@@ -1,0 +1,136 @@
+/* Keep notification feedback above profile and background dialogs. */
+.corner-notice,
+.quick-send-toast,
+.notification-permission-notice {
+  z-index: 200 !important;
+}
+
+.notification-diagnostics {
+  width: 100%;
+  display: grid;
+  gap: 6px;
+  padding: 8px 9px;
+  border: 1px solid rgba(129, 85, 90, 0.11);
+  border-radius: 14px;
+  background: rgba(255, 248, 250, 0.72);
+}
+
+.notification-diagnostic-head,
+.notification-diagnostic-actions {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.notification-diagnostic-head {
+  justify-content: space-between;
+}
+
+.notification-diagnostic-head > b {
+  color: var(--berry-deep);
+  font-size: 13px;
+}
+
+.notification-diagnostic-summary {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.notification-diagnostic-summary.is-ok {
+  color: #3f8a68;
+}
+
+.notification-diagnostic-summary.is-warn {
+  color: #9a654d;
+}
+
+.notification-diagnostic-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 5px;
+}
+
+.notification-diagnostic-item {
+  min-width: 0;
+  min-height: 28px;
+  display: grid;
+  grid-template-columns: 6px minmax(0, 1fr);
+  grid-template-rows: auto auto;
+  column-gap: 5px;
+  align-content: center;
+  padding: 4px 6px;
+  border-radius: 9px;
+  background: rgba(255, 253, 249, 0.82);
+}
+
+.notification-diagnostic-item i {
+  grid-row: 1 / 3;
+  align-self: center;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #9d9596;
+}
+
+.notification-diagnostic-item small,
+.notification-diagnostic-item b {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.notification-diagnostic-item small {
+  color: var(--muted);
+  font-size: 8px;
+  line-height: 1.05;
+}
+
+.notification-diagnostic-item b {
+  color: var(--berry-deep);
+  font-size: 10px;
+  line-height: 1.15;
+}
+
+.notification-diagnostic-item.is-ok i {
+  background: #55a47c;
+}
+
+.notification-diagnostic-item.is-warn i {
+  background: #d39962;
+}
+
+.notification-diagnostic-item.is-bad i {
+  background: #c56671;
+}
+
+.notification-diagnostic-result {
+  min-width: 0;
+  flex: 1;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 10px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.notification-diagnostic-actions button {
+  min-height: 28px;
+  padding: 4px 9px;
+  border-radius: 999px;
+  box-shadow: none;
+  font-size: 10px;
+}
+
+.notification-recheck-button {
+  border-color: rgba(129, 85, 90, 0.13);
+  background: rgba(255, 253, 249, 0.86);
+  color: var(--berry);
+}
+
+@media (max-width: 560px) {
+  .space-profile-modal {
+    max-height: calc(100dvh - 20px);
+    overflow-y: auto;
+  }
+}
